@@ -88,7 +88,6 @@ EventViewerCustomViewName                 = Создание процесса
 EventViewerCustomViewDescription          = Отслеживание запускаемых процессов и активности PowerShell
 EventViewerCustomViewNotification         = Настраиваемое представление "Настраиваемые представления\\{0}" создано в Просмотре событий для отслеживания запускаемых процессов и активности PowerShell.
 ThirdPartyAVInstalled                     = Установлен сторонний антивирус.
-NoHomeWindowsEditionSupport               = Домашняя редакция Windows не поддерживает функцию "{0}".
 EnableHardwareVT                          = Включите виртуализацию в UEFI.
 ActiveNetworkAdapterNotFound              = Не удалось определить используемый сетевой адаптер: активное сетевое подключение не найдено. Подключитесь к сети.
 DNSServerNotResponding                    = Сервер DNS-over-HTTPS "{0}" не отвечает. Возвращены DNS-серверы, которые работали до этого.

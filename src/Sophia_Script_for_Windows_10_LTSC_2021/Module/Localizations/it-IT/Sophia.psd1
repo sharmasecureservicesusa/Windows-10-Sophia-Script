@@ -74,7 +74,6 @@ EventViewerCustomViewName                 = Creazione di processi
 EventViewerCustomViewDescription          = Tenere traccia dei processi avviati e dell'attività di PowerShell
 EventViewerCustomViewNotification         = La visualizzazione personalizzata "Visualizzazioni personalizzate\\{0}" è stata creata nel Visualizzatore eventi per tenere traccia dei processi avviati e dell'attività di PowerShell.
 ThirdPartyAVInstalled                     = È installato un antivirus di terze parti.
-EnableHardwareVT                          = Attiva la virtualizzazione nell'UEFI.
 ThirdPartyArchiverInstalled               = È installato un programma di archiviazione di terze parti.
 RestartWarning                            = Assicurati di riavviare il PC.
 RestorePointVolume                        = Le copie shadow (inclusi i punti di ripristino) dell'unità di sistema occupano {0} GB.

@@ -84,7 +84,6 @@ EventViewerCustomViewName                 = Process Creation
 EventViewerCustomViewDescription          = Track launched processes and PowerShell activity
 EventViewerCustomViewNotification         = The "Custom Views\\{0}" custom view was created in Event Viewer to track launched processes and PowerShell activity.
 ThirdPartyAVInstalled                     = A third-party antivirus is installed.
-NoHomeWindowsEditionSupport               = Windows Home edition doesn't support the "{0}" function.
 EnableHardwareVT                          = Enable virtualization in UEFI.
 ActiveNetworkAdapterNotFound              = Couldn't determine the network adapter currently in use: no active network connection was found. Connect to a network.
 DNSServerNotResponding                    = The "{0}" DNS-over-HTTPS server isn't responding. The DNS servers that worked before were restored.

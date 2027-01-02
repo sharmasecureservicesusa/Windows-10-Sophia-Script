@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+* `WindowsSandbox` removed
 * `DNSoverHTTPS` fixed
   * If the chosen DNS-over-HTTPS server isn't responding, the DNS servers that worked before are restored: the ones set manually together with their DNS-over-HTTPS settings, otherwise the default ones
   * `DNSoverHTTPS -Reset` and the rollback change only the network adapter in use: DNS-over-HTTPS settings of other adapters are kept

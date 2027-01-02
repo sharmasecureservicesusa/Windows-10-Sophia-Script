@@ -84,7 +84,6 @@ EventViewerCustomViewName                 = Criação de processo
 EventViewerCustomViewDescription          = Rastreamento dos processos iniciados e da atividade do PowerShell
 EventViewerCustomViewNotification         = O modo de exibição personalizado "Modos de Exibição Personalizados\\{0}" foi criado no Visualizador de Eventos para rastrear os processos iniciados e a atividade do PowerShell.
 ThirdPartyAVInstalled                     = Um antivírus de terceiros está instalado.
-NoHomeWindowsEditionSupport               = A edição Windows Home não suporta a função "{0}".
 EnableHardwareVT                          = Ative a virtualização no UEFI.
 ActiveNetworkAdapterNotFound              = Não foi possível determinar o adaptador de rede em uso: nenhuma conexão de rede ativa foi encontrada. Conecte-se a uma rede.
 DNSServerNotResponding                    = O servidor DNS-over-HTTPS "{0}" não está respondendo. Os servidores DNS que funcionavam antes foram restaurados.

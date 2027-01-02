@@ -440,14 +440,6 @@ Install-VCRedist
 # Установить последнюю версию .NET Desktop Runtime 10 и 11 x64. Требуется соединение с интернетом
 Install-DotNetRuntimes -Runtimes NET10, NET11
 
-# Enable Windows Sandbox. Restart needed
-# Включить Песочницу Windows. Необходима перезагрузка
-# WindowsSandbox -Enable
-
-# Disable Windows Sandbox (default value). Restart needed
-# Выключить Песочницу Windows (значение по умолчанию). Необходима перезагрузка
-# WindowsSandbox -Disable
-
 # Turn on Storage Sense
 # Включить Контроль памяти
 StorageSense -Enable

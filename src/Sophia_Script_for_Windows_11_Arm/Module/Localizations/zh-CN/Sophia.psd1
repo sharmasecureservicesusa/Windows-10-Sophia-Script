@@ -84,7 +84,6 @@ EventViewerCustomViewName                 = 进程创建
 EventViewerCustomViewDescription          = 跟踪已启动的进程和 PowerShell 活动
 EventViewerCustomViewNotification         = 已在事件查看器中创建"自定义视图\\{0}"自定义视图，用于跟踪已启动的进程和 PowerShell 活动。
 ThirdPartyAVInstalled                     = 已安装第三方杀毒软件。
-NoHomeWindowsEditionSupport               = Windows 家庭版不支持"{0}"功能。
 EnableHardwareVT                          = 请在 UEFI 中启用虚拟化。
 ActiveNetworkAdapterNotFound              = 无法确定当前使用的网络适配器：未找到活动的网络连接。请连接到网络。
 DNSServerNotResponding                    = "{0}" DNS-over-HTTPS 服务器没有响应。已恢复之前可用的 DNS 服务器。

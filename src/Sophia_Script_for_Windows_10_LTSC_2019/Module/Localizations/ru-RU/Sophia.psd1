@@ -66,7 +66,6 @@ EventViewerCustomViewName                 = Создание процесса
 EventViewerCustomViewDescription          = Отслеживание запускаемых процессов и активности PowerShell
 EventViewerCustomViewNotification         = Настраиваемое представление "Настраиваемые представления\\{0}" создано в Просмотре событий для отслеживания запускаемых процессов и активности PowerShell.
 ThirdPartyAVInstalled                     = Установлен сторонний антивирус.
-EnableHardwareVT                          = Включите виртуализацию в UEFI.
 ThirdPartyArchiverInstalled               = Установлен сторонний архиватор.
 RestartWarning                            = Обязательно перезагрузите ваш ПК.
 RestorePointVolume                        = Теневые копии (включая точки восстановления) на системном диске занимают {0} ГБ.

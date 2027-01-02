@@ -74,7 +74,6 @@ EventViewerCustomViewName                 = 进程创建
 EventViewerCustomViewDescription          = 跟踪已启动的进程和 PowerShell 活动
 EventViewerCustomViewNotification         = 已在事件查看器中创建"自定义视图\\{0}"自定义视图，用于跟踪已启动的进程和 PowerShell 活动。
 ThirdPartyAVInstalled                     = 已安装第三方杀毒软件。
-EnableHardwareVT                          = 请在 UEFI 中启用虚拟化。
 ThirdPartyArchiverInstalled               = 已安装第三方归档工具。
 RestartWarning                            = 请务必重新启动您的电脑。
 RestorePointVolume                        = 系统盘的卷影副本（包括还原点）占用了 {0} GB。

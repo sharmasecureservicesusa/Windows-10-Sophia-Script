@@ -87,7 +87,6 @@ EventViewerCustomViewName                 = Folyamat létrehozása
 EventViewerCustomViewDescription          = Az elindított folyamatok és a PowerShell-tevékenység nyomon követése
 EventViewerCustomViewNotification         = Az "Egyéni nézetek\\{0}" egyéni nézet létrejött az Eseménynaplóban az elindított folyamatok és a PowerShell-tevékenység nyomon követéséhez.
 ThirdPartyAVInstalled                     = Harmadik féltől származó vírusirtó van telepítve.
-NoHomeWindowsEditionSupport               = A Windows Home Edition nem támogatja a "{0}" funkciót.
 EnableHardwareVT                          = Engedélyezze a virtualizációt az UEFI-ben.
 ActiveNetworkAdapterNotFound              = Nem sikerült meghatározni a jelenleg használt hálózati adaptert: nem található aktív hálózati kapcsolat. Csatlakozzon egy hálózathoz.
 DNSServerNotResponding                    = A(z) "{0}" DNS-over-HTTPS-kiszolgáló nem válaszol. A korábban működő DNS-kiszolgálók visszaállítása megtörtént.

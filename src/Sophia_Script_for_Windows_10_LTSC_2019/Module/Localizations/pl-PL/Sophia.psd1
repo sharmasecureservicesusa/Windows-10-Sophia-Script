@@ -66,7 +66,6 @@ EventViewerCustomViewName                 = Tworzenie procesu
 EventViewerCustomViewDescription          = Śledzenie uruchamianych procesów i aktywności PowerShell
 EventViewerCustomViewNotification         = Widok niestandardowy "Widoki niestandardowe\\{0}" został utworzony w Podglądzie zdarzeń w celu śledzenia uruchamianych procesów i aktywności PowerShell.
 ThirdPartyAVInstalled                     = Zainstalowano program antywirusowy innej firmy.
-EnableHardwareVT                          = Włącz wirtualizację w UEFI.
 ThirdPartyArchiverInstalled               = Zainstalowano archiwizator innej firmy.
 RestartWarning                            = Pamiętaj o ponownym uruchomieniu komputera.
 RestorePointVolume                        = Kopie w tle (w tym punkty przywracania) dla dysku systemowego zajmują {0} GB.

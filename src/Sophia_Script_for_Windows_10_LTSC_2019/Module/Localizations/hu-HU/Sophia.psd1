@@ -66,7 +66,6 @@ EventViewerCustomViewName                 = Folyamat létrehozása
 EventViewerCustomViewDescription          = Az elindított folyamatok és a PowerShell-tevékenység nyomon követése
 EventViewerCustomViewNotification         = Az "Egyéni nézetek\\{0}" egyéni nézet létrejött az Eseménynaplóban az elindított folyamatok és a PowerShell-tevékenység nyomon követéséhez.
 ThirdPartyAVInstalled                     = Harmadik féltől származó vírusirtó van telepítve.
-EnableHardwareVT                          = Engedélyezze a virtualizációt az UEFI-ben.
 ThirdPartyArchiverInstalled               = Harmadik féltől származó tömörítőprogram van telepítve.
 RestartWarning                            = Feltétlenül indítsa újra a számítógépet.
 RestorePointVolume                        = A rendszermeghajtó árnyékmásolatai (a visszaállítási pontokkal együtt) {0} GB helyet foglalnak.

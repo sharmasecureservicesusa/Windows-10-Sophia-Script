@@ -88,7 +88,6 @@ EventViewerCustomViewName                 = Tworzenie procesu
 EventViewerCustomViewDescription          = Śledzenie uruchamianych procesów i aktywności PowerShell
 EventViewerCustomViewNotification         = Widok niestandardowy "Widoki niestandardowe\\{0}" został utworzony w Podglądzie zdarzeń w celu śledzenia uruchamianych procesów i aktywności PowerShell.
 ThirdPartyAVInstalled                     = Zainstalowano program antywirusowy innej firmy.
-NoHomeWindowsEditionSupport               = Wersja Windows Home nie obsługuje funkcji "{0}".
 EnableHardwareVT                          = Włącz wirtualizację w UEFI.
 ActiveNetworkAdapterNotFound              = Nie można określić aktualnie używanej karty sieciowej: nie znaleziono aktywnego połączenia sieciowego. Połącz się z siecią.
 DNSServerNotResponding                    = Serwer DNS-over-HTTPS "{0}" nie odpowiada. Przywrócono serwery DNS, które działały wcześniej.

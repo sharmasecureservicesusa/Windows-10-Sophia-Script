@@ -84,7 +84,6 @@ EventViewerCustomViewName                 = İşlem Oluşturma
 EventViewerCustomViewDescription          = Başlatılan işlemleri ve PowerShell etkinliğini izleyin
 EventViewerCustomViewNotification         = "Özel Görünümler\\{0}" özel görünümü, başlatılan işlemleri ve PowerShell etkinliğini izlemek için Olay Görüntüleyicisi'nde oluşturuldu.
 ThirdPartyAVInstalled                     = Üçüncü taraf bir antivirüs yüklüdür.
-NoHomeWindowsEditionSupport               = Windows Home sürümü "{0}" işlevini desteklemiyor.
 EnableHardwareVT                          = UEFI'de sanallaştırmayı etkinleştirin.
 ActiveNetworkAdapterNotFound              = Şu anda kullanılan ağ bağdaştırıcısı belirlenemedi: etkin ağ bağlantısı bulunamadı. Bir ağa bağlanın.
 DNSServerNotResponding                    = "{0}" DNS-over-HTTPS sunucusu yanıt vermiyor. Daha önce çalışan DNS sunucuları geri yüklendi.

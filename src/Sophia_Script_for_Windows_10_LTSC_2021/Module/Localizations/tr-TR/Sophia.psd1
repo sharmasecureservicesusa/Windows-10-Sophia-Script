@@ -74,7 +74,6 @@ EventViewerCustomViewName                 = İşlem Oluşturma
 EventViewerCustomViewDescription          = Başlatılan işlemleri ve PowerShell etkinliğini izleyin
 EventViewerCustomViewNotification         = "Özel Görünümler\\{0}" özel görünümü, başlatılan işlemleri ve PowerShell etkinliğini izlemek için Olay Görüntüleyicisi'nde oluşturuldu.
 ThirdPartyAVInstalled                     = Üçüncü taraf bir antivirüs yüklüdür.
-EnableHardwareVT                          = UEFI'de sanallaştırmayı etkinleştirin.
 ThirdPartyArchiverInstalled               = Üçüncü taraf bir arşivleyici yüklenmiştir.
 RestartWarning                            = Bilgisayarınızı yeniden başlatmayı unutmayın.
 RestorePointVolume                        = Sistem sürücüsündeki gölge kopyalar (geri yükleme noktaları dahil) {0} GB yer kaplıyor.

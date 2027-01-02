@@ -571,14 +571,6 @@ Install-VCRedist
 # Установить последнюю версию .NET Desktop Runtime 10 и 11 x64. Требуется соединение с интернетом
 Install-DotNetRuntimes -Runtimes NET10, NET11
 
-# Enable Windows Sandbox. Restart needed
-# Включить Песочницу Windows. Необходима перезагрузка
-# WindowsSandbox -Enable
-
-# Disable Windows Sandbox (default value). Restart needed
-# Выключить Песочницу Windows (значение по умолчанию). Необходима перезагрузка
-# WindowsSandbox -Disable
-
 # Turn on Storage Sense
 # Включить Контроль памяти
 StorageSense -Enable
@@ -849,7 +841,7 @@ RestorePreviousFolders -Disable
 PreventEdgeShortcutCreation -Channels Stable, Beta, Dev, Canary
 
 # Do not prevent desktop shortcut creation upon Microsoft Edge update (default value)
-# Не предотвращать создание ярлыков на рабочем столе при обновлении Microsoft Edge (значение по умолчанию)
+# Разрешить создание ярлыков на рабочем столе при обновлении Microsoft Edge (значение по умолчанию)
 # PreventEdgeShortcutCreation -Disable
 
 # Back up the system registry to the %SystemRoot%\System32\config\RegBack folder when the PC restarts and create the RegIdleBackup task in Task Scheduler to manage subsequent backups. Restart needed
