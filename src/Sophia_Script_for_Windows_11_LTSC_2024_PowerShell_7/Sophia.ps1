@@ -19,10 +19,10 @@
 	.EXAMPLE Run the whole script
 	.\Sophia.ps1
 
-	.EXAMPLE Download and expand the latest Sophia Script archive (without running it) for the Windows and PowerShell versions it is run on
+	.EXAMPLE Download and expand the latest Sophia Script for Windows archive (without running it) for the Windows and PowerShell versions it is run on
 	iwr https://script.sophia.team -useb | iex
 
-	.EXAMPLE Download and expand the latest Sophia Script archive (without running it) from the latest commit for the Windows and PowerShell versions it is run on
+	.EXAMPLE Download and expand the latest Sophia Script for Windows archive (without running it) from the latest commit for the Windows and PowerShell versions it is run on
 	iwr https://sl.sophia.team -useb | iex
 
 	.NOTES
@@ -110,7 +110,7 @@ ErrorReporting -Disable
 	For this feature to work, the diagnostic data level will be set to "Optional diagnostic data", and Windows Error Reporting will be turned on
 
 	Автоматически запускать средства устранения неполадок, а затем уведомлять
-	Чтобы заработала данная функция, уровень сбора диагностических данных ОС будет установлен на "Необязательные диагностические данные" и включится создание отчетов об ошибках Windows
+	Для этого скрипт установит уровень сбора диагностических данных "Необязательные диагностические данные" и включит отчеты об ошибках Windows
 #>
 RecommendedTroubleshooting -Automatically
 
@@ -119,7 +119,7 @@ RecommendedTroubleshooting -Automatically
 	For this feature to work, the diagnostic data level will be set to "Optional diagnostic data", and Windows Error Reporting will be turned on
 
 	Спрашивать перед запуском средств устранения неполадок (значение по умолчанию)
-	Чтобы заработала данная функция, уровень сбора диагностических данных ОС будет установлен на "Необязательные диагностические данные" и включится создание отчетов об ошибках Windows
+	Для этого скрипт установит уровень сбора диагностических данных "Необязательные диагностические данные" и включит отчеты об ошибках Windows
 #>
 # RecommendedTroubleshooting -Default
 
@@ -845,7 +845,7 @@ RestorePreviousFolders -Disable
 # Import-Associations
 
 # List Microsoft Edge channels to prevent desktop shortcut creation upon its update
-# Перечислите каналы Microsoft Edge для предотвращения создания ярлыков на рабочем столе после его обновления
+# Укажите каналы Microsoft Edge, для которых не нужно создавать ярлыки на рабочем столе после обновления
 PreventEdgeShortcutCreation -Channels Stable, Beta, Dev, Canary
 
 # Do not prevent desktop shortcut creation upon Microsoft Edge update (default value)
@@ -959,11 +959,11 @@ AppsSmartScreen -Enable
 # AppsSmartScreen -Disable
 
 # Disable the Attachment Manager marking files that have been downloaded from the Internet as unsafe
-# Выключить отметку Диспетчером вложений файлов, скачанных из интернета, как небезопасных
+# Не помечать файлы, скачанные из интернета, как небезопасные
 SaveZoneInformation -Disable
 
 # Enable the Attachment Manager marking files that have been downloaded from the Internet as unsafe (default value)
-# Включить отметку Диспетчером вложений файлов, скачанных из интернета, как небезопасных (значение по умолчанию)
+# Помечать файлы, скачанные из интернета, как небезопасные (значение по умолчанию)
 # SaveZoneInformation -Enable
 
 # Enable DNS-over-HTTPS using Cloudflare DNS

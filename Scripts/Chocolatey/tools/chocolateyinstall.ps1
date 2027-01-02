@@ -1,6 +1,6 @@
 <#
 	.SYNOPSIS
-	Get direct URL of Sophia Script archive, depending on which Windows it is run on
+	Get direct URL of Sophia Script for Windows archive, depending on which Windows it is run on
 
 	.DESCRIPTION
 	For example, if you start script on Windows 11 you will start downloading Sophia Script for Windows 11
@@ -130,7 +130,7 @@ switch ($BuildNumber)
 # No archive was chosen: Windows build is unsupported, or it is build 26100 which is supported for Windows 11 Enterprise LTSC 2024 only
 if (-not $URL)
 {
-	throw "Sophia Script doesn't support Windows build $BuildNumber. Supported builds: 17763 (Windows 10 LTSC 2019), 19044 (Windows 10 LTSC 2021), 19045 (Windows 10 22H2), 26100 (Windows 11 Enterprise LTSC 2024 only), 26300 and higher (Windows 11)."
+	throw "Sophia Script for Windows doesn't support Windows build $BuildNumber. Supported builds: 17763 (Windows 10 LTSC 2019), 19044 (Windows 10 LTSC 2021), 19045 (Windows 10 22H2), 26100 (Windows 11 Enterprise LTSC 2024 only), 26300 and higher (Windows 11)."
 }
 
 Write-Verbose -Message "URL is $URL. Hash is $Hash" -Verbose

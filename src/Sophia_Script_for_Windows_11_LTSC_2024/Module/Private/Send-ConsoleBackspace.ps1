@@ -1,6 +1,6 @@
 ﻿<#
 	.SYNOPSIS
-	Bring the Sophia Script console window to the foreground and emulate sending the Backspace key to prevent the console window from freezing
+	Bring the Sophia Script for Windows console window to the foreground and emulate sending the Backspace key to prevent the console window from freezing
 
 	.EXAMPLE
 	Send-ConsoleBackspace

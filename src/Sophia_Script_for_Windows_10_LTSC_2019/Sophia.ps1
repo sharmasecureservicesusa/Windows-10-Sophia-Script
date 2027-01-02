@@ -19,10 +19,10 @@
 	.EXAMPLE Run the whole script
 	.\Sophia.ps1
 
-	.EXAMPLE Download and expand the latest Sophia Script archive (without running it) for the Windows and PowerShell versions it is run on
+	.EXAMPLE Download and expand the latest Sophia Script for Windows archive (without running it) for the Windows and PowerShell versions it is run on
 	iwr https://script.sophia.team -useb | iex
 
-	.EXAMPLE Download and expand the latest Sophia Script archive (without running it) from the latest commit for the Windows and PowerShell versions it is run on
+	.EXAMPLE Download and expand the latest Sophia Script for Windows archive (without running it) from the latest commit for the Windows and PowerShell versions it is run on
 	iwr https://sl.sophia.team -useb | iex
 
 	.NOTES
@@ -773,11 +773,11 @@ AppsSmartScreen -Enable
 # AppsSmartScreen -Disable
 
 # Disable the Attachment Manager marking files that have been downloaded from the Internet as unsafe
-# Выключить отметку Диспетчером вложений файлов, скачанных из интернета, как небезопасных
+# Не помечать файлы, скачанные из интернета, как небезопасные
 SaveZoneInformation -Disable
 
 # Enable the Attachment Manager marking files that have been downloaded from the Internet as unsafe (default value)
-# Включить отметку Диспетчером вложений файлов, скачанных из интернета, как небезопасных (значение по умолчанию)
+# Помечать файлы, скачанные из интернета, как небезопасные (значение по умолчанию)
 # SaveZoneInformation -Enable
 
 # Choose when to be notified about changes to your computer: never notify

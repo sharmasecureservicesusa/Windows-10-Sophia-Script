@@ -1,4 +1,4 @@
-name: Sophia Script 🐛
+name: Sophia Script for Windows 🐛
 description: Report errors or unexpected behavior 🤔
 body:
 - type: markdown
@@ -54,7 +54,7 @@ body:
 - type: input
   id: sophia-script-version
   attributes:
-    label: Sophia Script version
+    label: Sophia Script for Windows version
     description: Which version of Sophia Script for Windows are you using?
     placeholder: e.g. 8.0.0
   validations:

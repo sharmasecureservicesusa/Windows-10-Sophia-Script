@@ -1,6 +1,6 @@
 <#
 	.SYNOPSIS
-	Download the latest Sophia Script version, depending on which Windows or PowerShell versions are used to
+	Download the latest Sophia Script for Windows version, depending on which Windows or PowerShell versions are used to
 
 	.DESCRIPTION
 	For example, if you start script on Windows 11 via PowerShell 5.1 you will start downloading Sophia Script for Windows 11 PowerShell 5.1

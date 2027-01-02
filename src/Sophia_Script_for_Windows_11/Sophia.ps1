@@ -19,10 +19,10 @@
 	.EXAMPLE Run the whole script
 	.\Sophia.ps1
 
-	.EXAMPLE Download and expand the latest Sophia Script archive (without running it) for the Windows and PowerShell versions it is run on
+	.EXAMPLE Download and expand the latest Sophia Script for Windows archive (without running it) for the Windows and PowerShell versions it is run on
 	iwr https://script.sophia.team -useb | iex
 
-	.EXAMPLE Download and expand the latest Sophia Script archive (without running it) from the latest commit for the Windows and PowerShell versions it is run on
+	.EXAMPLE Download and expand the latest Sophia Script for Windows archive (without running it) from the latest commit for the Windows and PowerShell versions it is run on
 	iwr https://sl.sophia.team -useb | iex
 
 	.NOTES
@@ -86,7 +86,7 @@ CreateRestorePoint
 	Disabling the "Connected User Experiences and Telemetry" service (DiagTrack) may prevent you from getting XBOX achievements and affect Feedback Hub
 
 	Отключить службу "Функциональные возможности для подключенных пользователей и телеметрия" (DiagTrack) и блокировать соединение для исходящего трафика клиента единой телеметрии
-	Отключение службы "Функциональные возможности для подключенных пользователей и телеметрия" (DiagTrack) может привести к тому, что вы больше не сможете получать достижения XBOX, а также влияет на работу Feedback Hub
+	Если отключить службу, могут перестать приходить достижения XBOX и хуже работает Feedback Hub
 #>
 DiagTrackService -Disable
 
@@ -115,7 +115,7 @@ ErrorReporting -Disable
 	For this feature to work, the diagnostic data level will be set to "Optional diagnostic data", and Windows Error Reporting will be turned on
 
 	Автоматически запускать средства устранения неполадок, а затем уведомлять
-	Чтобы заработала данная функция, уровень сбора диагностических данных ОС будет установлен на "Необязательные диагностические данные" и включится создание отчетов об ошибках Windows
+	Для этого скрипт установит уровень сбора диагностических данных "Необязательные диагностические данные" и включит отчеты об ошибках Windows
 #>
 RecommendedTroubleshooting -Automatically
 
@@ -124,7 +124,7 @@ RecommendedTroubleshooting -Automatically
 	For this feature to work, the diagnostic data level will be set to "Optional diagnostic data", and Windows Error Reporting will be turned on
 
 	Спрашивать перед запуском средств устранения неполадок (значение по умолчанию)
-	Чтобы заработала данная функция, уровень сбора диагностических данных ОС будет установлен на "Необязательные диагностические данные" и включится создание отчетов об ошибках Windows
+	Для этого скрипт установит уровень сбора диагностических данных "Необязательные диагностические данные" и включит отчеты об ошибках Windows
 #>
 # RecommendedTroubleshooting -Default
 
@@ -896,7 +896,7 @@ DefaultTerminalApp -WindowsTerminal
 # DefaultTerminalApp -ConsoleHost
 
 # List Microsoft Edge channels to prevent desktop shortcut creation upon its update
-# Перечислите каналы Microsoft Edge для предотвращения создания ярлыков на рабочем столе после его обновления
+# Укажите каналы Microsoft Edge, для которых не нужно создавать ярлыки на рабочем столе после обновления
 PreventEdgeShortcutCreation -Channels Stable, Beta, Dev, Canary
 
 # Do not prevent desktop shortcut creation upon Microsoft Edge update (default value)
@@ -943,7 +943,7 @@ Uninstall-UWPApps
 	To prevent the "You'll need a new app to open this ms-gamingoverlay" warning from popping up, you need to disable the XBOX Game Bar app, even if you uninstalled it before
 
 	Отключить XBOX Game Bar
-	Чтобы предотвратить появление предупреждения "Вам понадобится новое приложение, чтобы открыть этот ms-gamingoverlay", вам необходимо отключить приложение XBOX Game Bar, даже если вы удалили его раньше
+	Чтобы не появлялось предупреждение "Вам понадобится новое приложение, чтобы открыть этот ms-gamingoverlay", отключите XBOX Game Bar, даже если уже удалили его
 #>
 XBOXGameBar -Disable
 
@@ -1056,11 +1056,11 @@ AppsSmartScreen -Enable
 # AppsSmartScreen -Disable
 
 # Disable the Attachment Manager marking files that have been downloaded from the Internet as unsafe
-# Выключить отметку Диспетчером вложений файлов, скачанных из интернета, как небезопасных
+# Не помечать файлы, скачанные из интернета, как небезопасные
 SaveZoneInformation -Disable
 
 # Enable the Attachment Manager marking files that have been downloaded from the Internet as unsafe (default value)
-# Включить отметку Диспетчером вложений файлов, скачанных из интернета, как небезопасных (значение по умолчанию)
+# Помечать файлы, скачанные из интернета, как небезопасные (значение по умолчанию)
 # SaveZoneInformation -Enable
 
 # Enable DNS-over-HTTPS using Cloudflare DNS
